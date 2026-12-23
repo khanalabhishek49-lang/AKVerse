@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AKVerse | Digital Creative Services by Abhishek Khanal</title>
+  <meta name="description" content="AKVerse by Abhishek Khanal offers creative design, video, presentation, document and report services to turn ideas into meaningful digital creations.">
+  <meta name="theme-color" content="#080D20">
+  <meta property="og:title" content="AKVerse | Your Vision. Our Creativity. One Universe.">
+  <meta property="og:description" content="Creative digital solutions designed to make your ideas stand out.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-preview.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="AKVerse home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span><strong>AKVerse</strong><small>by Abhishek Khanal</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#finder">Service Finder</a>
+        <a href="#process">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#enquiry">Get Started</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> AKVerse by Abhishek Khanal</p>
+          <h1>Your Vision.<br>Our Creativity.<br><em>One Universe.</em></h1>
+          <p class="hero-lead">Creative digital solutions designed to make your ideas stand out.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#enquiry">Get Started <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#portfolio">Explore Our Work</a>
+          </div>
+          <p class="tagline">Create <b>•</b> Edit <b>•</b> Connect</p>
+        </div>
+        <div class="hero-visual" aria-label="AKVerse creative workspace preview">
+          <div class="preview-window">
+            <div class="preview-bar"><i></i><i></i><i></i><span>AKVerse Workspace</span></div>
+            <div class="preview-body">
+              <div class="preview-side">
+                <span class="active"></span><span></span><span></span><span></span>
+              </div>
+              <div class="preview-canvas">
+                <span class="canvas-label">DESIGN IN PROGRESS</span>
+                <h2>Your idea,<br><strong>made visible.</strong></h2>
+                <div class="canvas-art">
+                  <div class="art-ring"></div>
+                  <div class="art-card"></div>
+                  <div class="art-dot"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-chip chip-top"><span>✓</span> Creative work</div>
+          <div class="floating-chip chip-bottom"><span>✦</span> Ready for your vision</div>
+        </div>
+      </div>
+      <a class="hero-scroll-cue" href="#services"><span aria-hidden="true"></span>Scroll to explore</a>
+    </section>
+
+    <section class="section customer-area" id="customer-area">
+      <div class="container customer-area-grid">
+        <div>
+          <p class="section-kicker">Customer Dashboard</p>
+          <h2>Project tracking, ready for secure setup.</h2>
+          <p>Look up an order request prepared in this browser. Live tracking and private order records require an authenticated backend.</p>
+          <form class="tracker-form" id="tracker-form">
+            <label for="tracker-reference">Enquiry or order reference</label>
+            <input id="tracker-reference" type="text" required placeholder="Example: AKV-2026-001">
+            <button class="button button-primary" type="submit">Check Status</button>
+            <p class="form-status" id="tracker-status" role="status"></p>
+          </form>
+        </div>
+        <div class="tracker-panel">
+          <p class="section-kicker">Project Progress</p>
+          <ol class="tracker-list" id="tracker-list">
+            <li data-stage="Awaiting Payment">Awaiting Payment</li>
+            <li data-stage="Payment Awaiting Verification">Payment Awaiting Verification</li>
+            <li data-stage="Payment Submitted">Payment Submitted</li>
+            <li data-stage="Under Verification">Under Verification</li>
+            <li data-stage="Payment Confirmed">Payment Confirmed</li>
+            <li data-stage="Work in Progress">Work in Progress</li>
+            <li data-stage="Completed">Completed</li>
+            <li data-stage="Cancelled">Cancelled</li>
+            <li data-stage="Refund Pending">Refund Pending</li>
+          </ol>
+          <p class="tracker-note" id="tracker-note">Prepared requests are available only in this browser session. No private customer records or live status updates are stored by this static website.</p>
+          <div class="tracker-result" id="tracker-result" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust-center" id="trust-center">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">Why Customers Can Trust AKVerse</p><h2>Honest service, clear expectations.</h2></div>
+        </div>
+        <div class="policy-grid">
+          <article><h3>How It Works</h3><p>Choose a service, review requirements, confirm a quotation and approve work before delivery.</p></article>
+          <article><h3>Pricing Policy</h3><p>Starting MRP and packages are editable suggestions; final scope is confirmed by quotation.</p></article>
+          <article><h3>Revision Policy</h3><p>Revision limits follow the confirmed package. Additional revisions require agreement and possible charges.</p></article>
+          <article><h3>Cancellation Policy</h3><p>Cancellation terms, completed work and applicable charges must be discussed before confirmation.</p></article>
+          <article><h3>Refund Policy</h3><p>No automatic refund is promised. Eligible refunds require review and confirmation by authorized staff.</p></article>
+          <article><h3>Privacy Policy</h3><p>Personal and project information should be processed only for the requested service and protected through secure storage.</p></article>
+          <article><h3>Terms of Service</h3><p>Customers are responsible for approved content and lawful use of supplied materials.</p></article>
+          <article><h3>Human Support</h3><p>Support is available through configured contact channels. No response time is guaranteed unless published separately.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section digital-products" id="digital-products">
+      <div class="container digital-grid">
+        <div>
+          <p class="section-kicker">Future Digital Store</p>
+          <h2>Template products, ready for a future launch.</h2>
+          <p>CV, presentation, social media, planner and study templates may be published only after they are original or properly licensed and a secure download process is configured.</p>
+        </div>
+        <div class="digital-note"><strong>Digital store not active</strong><span>No fake products or paid checkout are enabled.</span></div>
+      </div>
+    </section>
+
+    <section class="section finder" id="finder">
+      <div class="container finder-grid">
+        <div>
+          <p class="section-kicker">Smart Service Finder</p>
+          <h2>Not sure which service fits?</h2>
+          <p>Tell us what you want to create and get a guided recommendation.</p>
+        </div>
+        <form class="finder-form" id="finder-form">
+          <label for="finder-need">What do you want to achieve?</label>
+          <select id="finder-need" required>
+            <option value="">Choose your project type</option>
+            <option value="cv">Create or improve a CV or resume</option>
+            <option value="thumbnail">Design a YouTube thumbnail</option>
+            <option value="social">Create a poster or social media post</option>
+            <option value="graphic">Design a logo or brand graphic</option>
+            <option value="video">Edit a short video or reel</option>
+            <option value="ppt">Prepare a presentation</option>
+            <option value="nepali-notes">Create neat Nepali handwritten or formatted notes</option>
+            <option value="english-notes">Create neat English handwritten or formatted notes</option>
+            <option value="lab">Format an actual lab report</option>
+            <option value="report">Prepare a project or formal report</option>
+          </select>
+          <label for="finder-format">Preferred format</label>
+          <select id="finder-format">
+            <option value="">No preference</option>
+            <option>Digital document</option>
+            <option>Handwritten-style document</option>
+            <option>Editable design file</option>
+            <option>Print or PDF</option>
+          </select>
+          <button class="button button-primary" type="submit">Find the Right Service for Me</button>
+          <div class="finder-result" id="finder-result" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="section-kicker">About AKVerse</p>
+          <h2>A digital creative platform for ideas in motion.</h2>
+        </div>
+        <div class="about-copy">
+          <p class="about-story">AKVerse is a digital creative platform focused on making professional creative services accessible. We bring design, documents, presentations and content together around the ideas people want to share.</p>
+          <div class="about-principles">
+            <article><span>Mission</span><p>Turn ideas into meaningful digital creations.</p></article>
+            <article><span>Vision</span><p>Make thoughtful creative support easier to access.</p></article>
+            <article><span>Values</span><p>Clarity, care and honest collaboration.</p></article>
+          </div>
+          <p>Our creative approach starts with listening, shaping a clear direction, and refining the work around each customer's needs.</p>
+          <p class="signature">AKVerse <span>by Abhishek Khanal</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section founder" id="founder">
+      <div class="container founder-grid">
+        <div class="founder-card" aria-label="AKVerse founder monogram">
+          <div class="founder-monogram">AK</div>
+          <div class="founder-accent"></div>
+          <span class="founder-card-label">Founder · AKVerse</span>
+        </div>
+        <div class="founder-copy">
+          <p class="section-kicker">Meet the Founder</p>
+          <h2>Abhishek Khanal</h2>
+          <p>Abhishek Khanal founded AKVerse around a simple idea: creative services should help people communicate with confidence. The platform brings design, editing and document support into one connected creative space.</p>
+          <div class="founder-mission"><span>Our mission</span><p>To turn ideas into meaningful digital creations.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Our Services</p>
+            <h2>One creative partner.<br>Twelve ways to bring ideas to life.</h2>
+          </div>
+          <p>Choose a service below to see what is available and submit a detailed request.</p>
+        </div>
+        <div class="service-grid" id="service-grid"></div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Transparent Pricing</p>
+            <h2>Clear starting prices.<br>Packages shaped to your project.</h2>
+          </div>
+          <p>These are starting MRP values. Final scope and quotation are confirmed before work begins.</p>
+        </div>
+        <div class="pricing-grid" id="pricing-grid"></div>
+        <div class="custom-quote">
+          <div>
+            <p class="section-kicker">Custom Quotation</p>
+            <h2>Need a larger or urgent project?</h2>
+            <p>Build an estimated breakdown for multiple items, extra pages, slides, reels or revisions.</p>
+          </div>
+          <form class="quote-calculator" id="quote-calculator">
+            <label for="quote-service">Service</label>
+            <select id="quote-service" name="service" required></select>
+            <div class="quote-fields">
+              <label for="quote-package">Package
+                <select id="quote-package" name="package">
+                  <option value="basic">Basic</option>
+                  <option value="standard">Standard</option>
+                  <option value="premium">Premium</option>
+                  <option value="custom">Custom scope</option>
+                </select>
+              </label>
+              <label for="quote-quantity">Quantity
+                <input id="quote-quantity" name="quantity" type="number" min="1" value="1" required>
+              </label>
+              <label for="quote-revisions">Additional revisions
+                <input id="quote-revisions" name="revisions" type="number" min="0" value="0" required>
+              </label>
+              <label for="quote-urgent">Urgency
+                <select id="quote-urgent" name="urgent">
+                  <option value="0">Standard</option>
+                  <option value="20">Urgent (+20%)</option>
+                </select>
+              </label>
+            </div>
+            <button class="button button-primary" type="submit">Calculate Estimate</button>
+            <div class="quote-result" id="quote-result" aria-live="polite"></div>
+            <small>Estimate only. Final quotation and additional charges require review and confirmation.</small>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section comparisons" id="comparisons">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">Before & After</p><h2>See the difference thoughtful design makes.</h2></div>
+          <p>Compare original fictional content with its redesign. Each example is an AKVerse demo project, never a customer result.</p>
+        </div>
+        <div class="filter-row comparison-filters" id="comparison-filters" role="group" aria-label="Filter comparisons by service"></div>
+        <div class="comparison-grid" id="comparison-grid"></div>
+      </div>
+    </section>
+
+    <section class="section feedback" id="feedback">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Customer Reviews &amp; Feedback</p>
+            <h2>Genuine feedback, after approval.</h2>
+          </div>
+          <p>No reviews are displayed until genuine, approved feedback is available.</p>
+        </div>
+        <div class="review-dashboard">
+          <aside class="rating-summary" aria-label="Approved review rating summary">
+            <div class="average-rating"><strong id="average-rating">0.0</strong><span>out of 5</span></div>
+            <div class="summary-stars" aria-label="Average rating">☆☆☆☆☆</div>
+            <p><strong id="approved-review-count">0</strong> approved reviews</p>
+            <div class="rating-distribution" id="rating-distribution"></div>
+          </aside>
+          <div class="approved-reviews">
+            <p class="feedback-empty" id="feedback-empty">Customer feedback will appear here as projects are completed.</p>
+            <div class="review-list" id="approved-review-list"></div>
+          </div>
+        </div>
+        <div class="feedback-grid">
+          <div>
+            <p class="section-kicker">Share Your Experience</p>
+            <h2>Submit a review for moderation.</h2>
+            <p class="backend-notice">A secure review backend is not connected yet. This form validates and prepares a review locally; it does not send or store the review.</p>
+          </div>
+          <div class="feedback-content">
+            <form class="feedback-form" id="feedback-form" novalidate>
+              <fieldset class="star-fieldset">
+                <legend>Rating <span aria-hidden="true">*</span></legend>
+                <div class="star-selector" id="star-selector" role="radiogroup" aria-label="Choose a rating from 1 to 5">
+                  <button type="button" class="star-button" role="radio" aria-checked="false" data-rating="1" aria-label="1 star">★</button>
+                  <button type="button" class="star-button" role="radio" aria-checked="false" data-rating="2" aria-label="2 stars">★</button>
+                  <button type="button" class="star-button" role="radio" aria-checked="false" data-rating="3" aria-label="3 stars">★</button>
+                  <button type="button" class="star-button" role="radio" aria-checked="false" data-rating="4" aria-label="4 stars">★</button>
+                  <button type="button" class="star-button" role="radio" aria-checked="false" data-rating="5" aria-label="5 stars">★</button>
+                </div>
+                <input type="hidden" id="feedback-rating" name="rating" value="">
+              </fieldset>
+              <label for="feedback-service">Service <span aria-hidden="true">*</span>
+                <select id="feedback-service" required><option value="">Select one of the 12 services</option></select>
+              </label>
+              <label for="feedback-name">Display name <span>(optional)</span>
+                <input id="feedback-name" type="text" maxlength="60" placeholder="Name or first name">
+              </label>
+              <label for="feedback-text">Written review <span>(optional)</span>
+                <textarea id="feedback-text" maxlength="1000" placeholder="Share your genuine experience"></textarea>
+              </label>
+              <p class="review-date">Submission date: <time id="feedback-date"></time></p>
+              <label class="check-label"><input id="feedback-public" type="checkbox"> I give permission for approved feedback to display my name publicly.</label>
+              <button class="button button-primary" type="submit">Submit Review for Moderation</button>
+              <p class="form-status" id="feedback-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-heading portfolio-heading">
+          <div>
+            <p class="section-kicker">Selected Work</p>
+            <h2>Demo project gallery</h2>
+          </div>
+          <p>These are original fictional demo projects created to show possible styles. They are not real customer work.</p>
+        </div>
+        <div class="filter-row" id="portfolio-filters" aria-label="Filter portfolio"></div>
+        <div class="portfolio-grid" id="portfolio-grid"></div>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">How It Works</p>
+            <h2>From your idea to a polished delivery.</h2>
+          </div>
+        </div>
+        <div class="process-grid">
+          <article><span>01</span><h3>Choose a service</h3><p>Select the creative service that fits your project.</p></article>
+          <article><span>02</span><h3>Submit requirements</h3><p>Share details, references and any available requirements.</p></article>
+          <article><span>03</span><h3>AKVerse reviews</h3><p>The request is reviewed for scope and missing information.</p></article>
+          <article><span>04</span><h3>Quotation discussed</h3><p>Project scope and quotation are discussed together.</p></article>
+          <article><span>05</span><h3>Customer confirms</h3><p>Work starts after the scope and quotation are confirmed.</p></article>
+          <article><span>06</span><h3>Review & delivery</h3><p>The final work is reviewed and delivered for the agreed format.</p></article>
+        </div>
+        <div class="status-strip" aria-label="Available order and payment status labels">
+          <span>Awaiting Payment</span><span>Payment Submitted</span><span>Under Verification</span><span>Payment Confirmed</span><span>Work in Progress</span><span>Completed</span><span>Cancelled</span><span>Refund Pending</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why" id="why">
+      <div class="container why-grid">
+        <div>
+          <p class="section-kicker">Why Choose AKVerse</p>
+          <h2>Clear communication.<br>Thoughtful detail.</h2>
+        </div>
+        <div class="why-list">
+          <article><span>01</span><div><h3>Detail-focused</h3><p>Layouts and documents are organized for clarity and consistency.</p></div></article>
+          <article><span>02</span><div><h3>Customer-led</h3><p>Your requirements guide the design and preparation process.</p></div></article>
+          <article><span>03</span><div><h3>Transparent process</h3><p>Scope, quotation and confirmation are discussed before work begins.</p></div></article>
+          <article><span>04</span><div><h3>Honest service</h3><p>We identify missing information and avoid making unsupported claims.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust" id="trust">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">How We Work</p>
+            <h2>Clear, respectful and transparent.</h2>
+          </div>
+        </div>
+        <div class="trust-grid">
+          <article><span>01</span><h3>Quotation process</h3><p>The project scope is reviewed before a quotation is discussed. Work begins only after customer confirmation.</p></article>
+          <article><span>02</span><h3>Revisions</h3><p>Revision scope and turnaround are discussed clearly before work starts, based on the agreed project requirements.</p></article>
+          <article><span>03</span><h3>Information protection</h3><p>Customer documents should be shared only through a secure, configured delivery method. Private files are not displayed publicly.</p></article>
+          <article><span>04</span><h3>Human support</h3><p>Configured email, WhatsApp or social contact options provide a direct route to human support.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <p class="section-kicker">Frequently Asked Questions</p>
+          <h2>Good to know.</h2>
+          <p>Quick answers before you send an enquiry.</p>
+        </div>
+        <div class="accordion" id="faq-list"></div>
+      </div>
+    </section>
+
+    <section class="section enquiry" id="enquiry">
+      <div class="container enquiry-grid">
+        <div class="enquiry-intro">
+          <p class="section-kicker">Customer Order Request</p>
+          <h2>Tell us what you need.</h2>
+          <p>Choose a service and provide the details. You can review everything before preparing the enquiry.</p>
+          <div class="enquiry-note"><strong>Request preparation only</strong><span>This static website does not send or store orders. Your reference and request summary are prepared in this browser; selected file contents are not uploaded.</span></div>
+        </div>
+        <form class="enquiry-form" id="enquiry-form">
+          <div class="form-step" id="step-select">
+            <div class="step-heading"><span>1</span><div><small>First step</small><h3>Choose a service</h3></div></div>
+            <label for="service-select">Service <b>*</b></label>
+            <select id="service-select" name="service" required></select>
+            <p class="enquiry-estimate" id="enquiry-estimate" aria-live="polite"></p>
+            <div id="dynamic-fields"></div>
+            <button class="button button-primary form-next" type="submit">Review Order Request <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="form-step form-review" id="step-review" hidden>
+            <div class="step-heading"><span>2</span><div><small>Review step</small><h3>Check your details</h3></div></div>
+            <div id="review-content"></div>
+            <div class="review-actions">
+              <button class="button button-secondary" type="button" id="edit-enquiry">Edit Details</button>
+              <button class="button button-primary" type="button" id="prepare-enquiry">Prepare Order Request</button>
+            </div>
+            <p class="form-status" id="form-status" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section payments" id="payments">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Pay Securely</p>
+            <h2>Official QR codes.<br>Verification first.</h2>
+          </div>
+          <p>QR images appear only when the official merchant files are provided. No wallet ID, merchant name, or account details are invented. Never share a PIN, password or OTP.</p>
+        </div>
+        <div class="payment-modes" aria-label="Payment mode">
+          <article class="payment-mode-demo"><strong>DEMO MODE</strong><span>Reference entry is a local preview only. Nothing is sent or processed.</span></article>
+          <article class="payment-mode-real"><strong>REAL PAYMENT MODE: OFF</strong><span>No live payment processing or payment confirmation is enabled.</span></article>
+        </div>
+        <p class="payment-scan-instructions"><strong>Scan &amp; Pay:</strong> Only scan a real official merchant QR after AKVerse confirms your quotation. Verify the merchant and amount in your wallet before authorizing payment. The placeholders below are not scannable payment codes.</p>
+        <div class="payment-grid" id="payment-grid"></div>
+        <div class="payment-verification">
+          <div>
+            <p class="section-kicker">Payment Reference</p>
+            <h3>Submit payment information</h3>
+            <p>This demo form only previews the awaiting-verification state. It does not send transaction details to AKVerse.</p>
+          </div>
+          <form id="payment-form">
+            <label for="payment-method">Payment method
+              <select id="payment-method" name="method" required>
+                <option value="">Select a method</option>
+              </select>
+            </label>
+            <label for="payment-order">Order or enquiry reference
+              <input id="payment-order" name="order" type="text" required placeholder="Example: AKV-2026-001">
+            </label>
+            <button class="button button-secondary copy-reference-button" type="button" id="copy-order-reference" disabled>Copy Order Reference</button>
+            <p class="payment-amount">Amount payable: <strong id="payment-amount">Confirm your quotation first</strong></p>
+            <label for="payment-reference">Transaction reference
+              <input id="payment-reference" name="reference" type="text" required placeholder="Enter the transaction ID">
+            </label>
+            <label for="payment-receipt">Optional payment receipt (image or PDF)
+              <input id="payment-receipt" name="receipt" type="file" accept="image/jpeg,image/png,application/pdf">
+            </label>
+            <p class="payment-upload-note">Receipt files are not uploaded or saved by this static website. A screenshot is not proof of payment; the owner must verify the transaction with the provider.</p>
+            <button class="button button-primary" type="submit">Submit Payment Information (Demo)</button>
+            <p class="form-status" id="payment-status" role="status"></p>
+          </form>
+        </div>
+        <div class="receipt-section">
+          <h3>Owner dashboard and payment setup</h3>
+          <p>No administrator dashboard, authentication, database, QR uploader, or payment-provider integration is configured for this static site. Do not add private credentials or enable real payments here. Before launch, the owner must set up server-side administrator authorization, private order storage, protected uploads, official QR/payment instructions, editable prices, and provider verification in test mode. A protected server-side application must verify transactions before changing order status or issuing receipts.</p>
+          <button class="button button-secondary" type="button" id="receipt-button" disabled>Receipt Available After Verification</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-kicker">Contact Us</p>
+          <h2>Have a project in mind?</h2>
+        </div>
+        <div class="contact-links" id="contact-links">
+          <a class="contact-link" id="whatsapp-link" href="#" hidden><span>WhatsApp</span><b>Open chat ↗</b></a>
+          <a class="contact-link" id="email-link" href="#" hidden><span>Email</span><b>Send a message ↗</b></a>
+          <a class="contact-link" id="facebook-link" href="#" hidden><span>Facebook</span><b>Visit page ↗</b></a>
+          <a class="contact-link" id="instagram-link" href="#" hidden><span>Instagram</span><b>Visit profile ↗</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home"><span class="brand-mark">A</span><span><strong>AKVerse</strong><small>by Abhishek Khanal</small></span></a>
+        <p>Create • Edit • Connect.</p>
+      </div>
+      <div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#portfolio">Portfolio</a><a href="#faq">FAQ</a><a href="#customer-area">Track Order</a><a href="#payments">Payments</a><a href="#trust-center">Privacy</a><a href="#trust-center">Terms</a><a href="#contact">Contact</a></div>
+      <div class="footer-connect">
+        <strong>Connect</strong>
+        <div id="footer-social-links" aria-label="Configured social and contact links"></div>
+        <p>Only configured AKVerse channels appear here.</p>
+      </div>
+      <p class="copyright">© <span id="year"></span> AKVerse. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="chatbot" id="chatbot">
+    <button class="chat-toggle" type="button" id="chat-toggle" aria-expanded="false" aria-controls="chat-window" aria-label="Open AKVerse Assistant">
+      <span class="chat-icon">✦</span><span class="chat-label">AKVerse Assistant</span>
+    </button>
+    <div class="chat-window" id="chat-window" hidden>
+      <div class="chat-header">
+        <div><span class="chat-avatar">A</span><div><strong>AKVerse Assistant</strong><small>Guided enquiry assistant</small></div></div>
+        <button type="button" id="chat-close" aria-label="Close assistant">×</button>
+      </div>
+      <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+      <div class="chat-options" id="chat-options"></div>
+      <form class="chat-input-row" id="chat-form">
+        <input class="chat-input" id="chat-input" type="text" autocomplete="off" placeholder="Type your project requirements..." aria-label="Message AKVerse Assistant">
+        <button class="chat-send" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close details">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="portfolio-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
